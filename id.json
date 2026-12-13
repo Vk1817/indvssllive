@@ -6,70 +6,70 @@
     {
       "id": "Star2h",
       "name": "Star Sports 2 Hindi",
-      "iframeSrc": "https://crickcast-tv.pages.dev/?id=Star2h",
+      "iframeSrc": "https://crickcast-star1.pages.dev/?id=H2HD",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "star2e",
       "name": "Star Sports 2 English",
-      "iframeSrc": "https://crickcast-tv.pages.dev/?id=Star2e",
+      "iframeSrc": "https://crickcast-star1.pages.dev/?id=E2HD",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "Tamil1",
       "name": "Star Sports 2 Tamil",
-      "iframeSrc": "https://crickcast-tv.pages.dev/?id=Tamil1",
+      "iframeSrc": "https://crickcast-star1.pages.dev/?id=TL2HD",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "Telugu1",
       "name": "Star Sports 2 Telugu",
-      "iframeSrc": "https://crickcast-tv.pages.dev/?id=Telugu1",
+      "iframeSrc": "http://crickcast-star1.pages.dev/?id=TU2HD",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "Kannada1",
       "name": "Star Sports 2 Kannada",
-      "iframeSrc": "https://crickcast-tv.pages.dev/?id=Kannada1",
+      "iframeSrc": "https://crickcast-star1.pages.dev/?id=KA2SD",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "w",
       "name": "Willow Cricbuzz",
-      "iframeSrc": "https://crickcast-tv.pages.dev/?id=w",
+      "iframeSrc": "https://crickcast-cricbuzz.pages.dev/?id=B0HMH452DJ",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "tnt1",
       "name": "TNT Sports",
-      "iframeSrc": "https://crickcast-tv.pages.dev/?id=tnt1",
+      "iframeSrc": "https://sportlink-json.pages.dev/drm?url=https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd&keys=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "sky2",
       "name": "Sky Cricket",
-      "iframeSrc": "https://crickcast-tv.pages.dev/?id=sky2",
+      "iframeSrc": "https://sportlink-json.pages.dev/sky2",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "fox505",
       "name": "Fox 505",
-      "iframeSrc": "https://crickcast-tv.pages.dev/?id=fox505",
+      "iframeSrc": "https://sportlink-json.pages.dev/fox505",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "ios",
-      "name": "TNT IOS",
-      "iframeSrc": "https://crickcast-tv.pages.dev/?id=ios",
+      "name": "TNT Ios",
+      "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://tvsen5.aynaott.com/asdfadsf/index.m3u8",
       "category": "Cricket",
       "logourl": ""
     }

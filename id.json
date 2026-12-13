@@ -1,0 +1,77 @@
+
+{
+  "last_updated": "13-12-26",
+  "updated": "Manually Updated",
+  "iframes": [
+    {
+      "id": "Star2h",
+      "name": "Star Sports 2 Hindi",
+      "iframeSrc": "https://crickcast-tv.pages.dev/?id=Star2h",
+      "category": "Cricket",
+      "logourl": ""
+    },
+    {
+      "id": "star2e",
+      "name": "Star Sports 2 English",
+      "iframeSrc": "https://crickcast-tv.pages.dev/?id=Star2e",
+      "category": "Cricket",
+      "logourl": ""
+    },
+    {
+      "id": "Tamil1",
+      "name": "Star Sports 2 Tamil",
+      "iframeSrc": "https://crickcast-tv.pages.dev/?id=Tamil1",
+      "category": "Cricket",
+      "logourl": ""
+    },
+    {
+      "id": "Telugu1",
+      "name": "Star Sports 2 Telugu",
+      "iframeSrc": "https://crickcast-tv.pages.dev/?id=Telugu1",
+      "category": "Cricket",
+      "logourl": ""
+    },
+    {
+      "id": "Kannada1",
+      "name": "Star Sports 2 Kannada",
+      "iframeSrc": "https://crickcast-tv.pages.dev/?id=Kannada1",
+      "category": "Cricket",
+      "logourl": ""
+    },
+    {
+      "id": "w",
+      "name": "Willow Cricbuzz",
+      "iframeSrc": "https://crickcast-tv.pages.dev/?id=w",
+      "category": "Cricket",
+      "logourl": ""
+    },
+    {
+      "id": "tnt1",
+      "name": "TNT Sports",
+      "iframeSrc": "https://crickcast-tv.pages.dev/?id=tnt1",
+      "category": "Cricket",
+      "logourl": ""
+    },
+    {
+      "id": "sky2",
+      "name": "Sky Cricket",
+      "iframeSrc": "https://crickcast-tv.pages.dev/?id=sky2",
+      "category": "Cricket",
+      "logourl": ""
+    },
+    {
+      "id": "fox505",
+      "name": "Fox 505",
+      "iframeSrc": "https://crickcast-tv.pages.dev/?id=fox505",
+      "category": "Cricket",
+      "logourl": ""
+    },
+    {
+      "id": "ios",
+      "name": "TNT IOS",
+      "iframeSrc": "https://crickcast-tv.pages.dev/?id=ios",
+      "category": "Cricket",
+      "logourl": ""
+    }
+  ]
+}

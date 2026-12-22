@@ -69,7 +69,7 @@
     {
       "id": "ios",
       "name": "FOX 501 Ios",
-      "iframeSrc": "https://sxcce.dpdns.org/live/89860.m3u8",
+      "iframeSrc": "https://sportlink-json.pages.dev/IOS?url=https://sxcce.dpdns.org/live/89860.m3u8",
       "category": "Cricket",
       "logourl": ""
     }

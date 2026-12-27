@@ -6,35 +6,35 @@
     {
       "id": "Star2h",
       "name": "Star Sports 2 Hindi",
-      "iframeSrc": "https://cdn-v10.pages.dev/star?id=H1HD",
+      "iframeSrc": "https://crickcast-star1.pages.dev/?id=362",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "star2e",
       "name": "Star Sports 2 English",
-      "iframeSrc": "https://cdn-v10.pages.dev/star?id=E1HD",
+      "iframeSrc": "https://crickcast-star1.pages.dev/?id=1106",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "Tamil1",
       "name": "Star Sports 2 Tamil",
-      "iframeSrc": "https://cdn-v10.pages.dev/star?id=TL1HD",
+      "iframeSrc": "https://crickcast-star1.pages.dev/?id=1124",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "Telugu1",
       "name": "Star Sports 2 Telugu",
-      "iframeSrc": "https://cdn-v10.pages.dev/star?id=TU1HD",
+      "iframeSrc": "https://crickcast-star1.pages.dev/?id=1651",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "Kannada1",
       "name": "Star Sports 2 Kannada",
-      "iframeSrc": "https://crickcast-star1.pages.dev/?id=KA1SD",
+      "iframeSrc": "https://crickcast-star1.pages.dev/?id=1650",
       "category": "Cricket",
       "logourl": ""
     },

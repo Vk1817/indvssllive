@@ -6,28 +6,28 @@
     {
       "id": "Star2h",
       "name": "Star Sports 2 Hindi",
-      "iframeSrc": "https://crickcast-star1.pages.dev/?id=H1HD",
+      "iframeSrc": "https://cdn-v10.pages.dev/star?id=H1HD",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "star2e",
       "name": "Star Sports 2 English",
-      "iframeSrc": "https://crickcast-star1.pages.dev/?id=E1HD",
+      "iframeSrc": "https://cdn-v10.pages.dev/star?id=E1HD",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "Tamil1",
       "name": "Star Sports 2 Tamil",
-      "iframeSrc": "https://crickcast-star1.pages.dev/?id=TL1HD",
+      "iframeSrc": "https://cdn-v10.pages.dev/star?id=TL1HD",
       "category": "Cricket",
       "logourl": ""
     },
     {
       "id": "Telugu1",
       "name": "Star Sports 2 Telugu",
-      "iframeSrc": "http://crickcast-star1.pages.dev/?id=TU1HD",
+      "iframeSrc": "https://cdn-v10.pages.dev/star?id=TU1HD",
       "category": "Cricket",
       "logourl": ""
     },
@@ -41,7 +41,7 @@
     {
       "id": "w",
       "name": "Willow Cricbuzz",
-      "iframeSrc": "https://crickcast-cricbuzz.pages.dev/?id=B0HTSJDMR1",
+      "iframeSrc": "https://cdn-v10.pages.dev/channel/willow",
       "category": "Cricket",
       "logourl": ""
     },
